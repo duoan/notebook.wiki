@@ -1,6 +1,9 @@
 # Week#9
 ## AI
 - [ ] [AWS Distributed Training](https://github.com/aws-samples/awsome-distributed-training)
+
+A awsome example of distributed training LLMs on AWS with large scale.
+
 - [ ] [AIInfra](https://github.com/chenzomi12/AIInfra)
 
 A great open course on AI infrastructure.
