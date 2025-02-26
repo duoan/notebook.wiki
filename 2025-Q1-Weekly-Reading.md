@@ -1,5 +1,8 @@
 # Week#9
 ## AI
+- [ ] [AIInfra](https://github.com/chenzomi12/AIInfra)
+
+A great open course on AI infrastructure.
 
 - [ ] [CUDA for Python Programmers (35 minute read)](https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.pyspur.dev%2Fblog%2Fintroduction_cuda_programming%3Futm_source=tldrai/1/01000195385a7785-56fc3fce-3ad9-47ed-aed8-35e853208a53-000000/mS_RIqd3zQkO6pPJI3bu0ggOvJZvdeDP6_V56eNOAWU=393)
 
