@@ -1,5 +1,6 @@
 # Week#9
 ## AI
+- [ ] [AWS Distributed Training](https://github.com/aws-samples/awsome-distributed-training)
 - [ ] [AIInfra](https://github.com/chenzomi12/AIInfra)
 
 A great open course on AI infrastructure.
